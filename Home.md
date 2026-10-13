@@ -78,10 +78,7 @@ The **Community Mode** program is a community distribution and incubation concep
 Always consult the repository for current normative definitions:
 
 - https://github.com/Kinirin/PTSIP
-- https://github.com/Kinirin/PTSIP/tree/main/spec
-- https://github.com/Kinirin/PTSIP/tree/main/decisions
-- https://github.com/Kinirin/PTSIP/tree/main/registry
-- https://github.com/Kinirin/PTSIP/tree/main/schemas
+- https://github.com/Kinirin/PTSIP/tree/main/src/ptsip/specdata
 
 ## Start here
 
